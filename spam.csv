@@ -1,0 +1,23 @@
+import pandas as pd
+
+data = {
+    "label": [
+        "spam","ham","spam","ham","spam",
+        "ham","spam","ham","spam","ham"
+    ],
+    
+    "message": [
+        "You won 10 lakh prize click this link",
+        "Are you coming to college today",
+        "Free recharge offer call now",
+        "Let us meet for lunch",
+        "Congratulations you selected for lottery",
+        "Please send notes pdf",
+        "Win iphone now limited offer",
+        "Where are you bro",
+        "Claim your free gift card",
+        "Assignment submission today"
+    ]
+}
+
+data = pd.DataFrame(data)
